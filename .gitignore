@@ -1,5 +1,4 @@
 pincer
 *.o
 src/*.o
-docs/sample_run.txt
 data/saved_registry.txt
