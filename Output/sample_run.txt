@@ -1,0 +1,368 @@
+
+=== Pincer (C Edition) ===
+1. Add package
+2. Add dependency (A needs B)
+3. Remove package
+4. Install package
+5. Uninstall package
+6. Show dependency tree
+7. Why (list dependents of X)
+8. Detect cycles
+9. List all packages
+10. Load / Save registry
+0. Exit
+Choice: Invalid input. Please enter a number (0-10).
+
+=== Pincer (C Edition) ===
+1. Add package
+2. Add dependency (A needs B)
+3. Remove package
+4. Install package
+5. Uninstall package
+6. Show dependency tree
+7. Why (list dependents of X)
+8. Detect cycles
+9. List all packages
+10. Load / Save registry
+0. Exit
+Choice: Invalid menu choice.
+
+=== Pincer (C Edition) ===
+1. Add package
+2. Add dependency (A needs B)
+3. Remove package
+4. Install package
+5. Uninstall package
+6. Show dependency tree
+7. Why (list dependents of X)
+8. Detect cycles
+9. List all packages
+10. Load / Save registry
+0. Exit
+Choice: Registry is empty.
+
+=== Pincer (C Edition) ===
+1. Add package
+2. Add dependency (A needs B)
+3. Remove package
+4. Install package
+5. Uninstall package
+6. Show dependency tree
+7. Why (list dependents of X)
+8. Detect cycles
+9. List all packages
+10. Load / Save registry
+0. Exit
+Choice:   1. Load from file
+  2. Save to file
+Choice: File path: Loaded 10 packages from 'data/registry.txt' (0 missing dependencies).
+No cycles detected.
+
+=== Pincer (C Edition) ===
+1. Add package
+2. Add dependency (A needs B)
+3. Remove package
+4. Install package
+5. Uninstall package
+6. Show dependency tree
+7. Why (list dependents of X)
+8. Detect cycles
+9. List all packages
+10. Load / Save registry
+0. Exit
+Choice: Packages (10/100):
+  zlib             1.3.1      [not installed] -> none
+  openssl          3.2.0      [not installed] -> zlib
+  curl             8.6.0      [not installed] -> openssl, zlib
+  json-c           0.17       [not installed] -> none
+  sqlite           3.45.1     [not installed] -> none
+  libhttp          2.1.0      [not installed] -> openssl, json-c
+  pincer-cli       1.0.0      [not installed] -> curl, json-c, sqlite
+  web-server       2.4.0      [not installed] -> libhttp, sqlite, zlib
+  analytics        0.9.2      [not installed] -> json-c, sqlite
+  app-bundle       3.0.0      [not installed] -> pincer-cli, web-server, analytics
+
+=== Pincer (C Edition) ===
+1. Add package
+2. Add dependency (A needs B)
+3. Remove package
+4. Install package
+5. Uninstall package
+6. Show dependency tree
+7. Why (list dependents of X)
+8. Detect cycles
+9. List all packages
+10. Load / Save registry
+0. Exit
+Choice: Package name: Version: Success.
+
+=== Pincer (C Edition) ===
+1. Add package
+2. Add dependency (A needs B)
+3. Remove package
+4. Install package
+5. Uninstall package
+6. Show dependency tree
+7. Why (list dependents of X)
+8. Detect cycles
+9. List all packages
+10. Load / Save registry
+0. Exit
+Choice: Package name: Version: Package already exists.
+
+=== Pincer (C Edition) ===
+1. Add package
+2. Add dependency (A needs B)
+3. Remove package
+4. Install package
+5. Uninstall package
+6. Show dependency tree
+7. Why (list dependents of X)
+8. Detect cycles
+9. List all packages
+10. Load / Save registry
+0. Exit
+Choice: Package (A): Depends on (B): Success.
+
+=== Pincer (C Edition) ===
+1. Add package
+2. Add dependency (A needs B)
+3. Remove package
+4. Install package
+5. Uninstall package
+6. Show dependency tree
+7. Why (list dependents of X)
+8. Detect cycles
+9. List all packages
+10. Load / Save registry
+0. Exit
+Choice: Package (A): Depends on (B): A package cannot depend on itself.
+
+=== Pincer (C Edition) ===
+1. Add package
+2. Add dependency (A needs B)
+3. Remove package
+4. Install package
+5. Uninstall package
+6. Show dependency tree
+7. Why (list dependents of X)
+8. Detect cycles
+9. List all packages
+10. Load / Save registry
+0. Exit
+Choice: Package (A): Depends on (B): Rejected: dependency would create a cycle.
+
+=== Pincer (C Edition) ===
+1. Add package
+2. Add dependency (A needs B)
+3. Remove package
+4. Install package
+5. Uninstall package
+6. Show dependency tree
+7. Why (list dependents of X)
+8. Detect cycles
+9. List all packages
+10. Load / Save registry
+0. Exit
+Choice: Package for tree: app-bundle (3.0.0)
+  |- pincer-cli (1.0.0)
+    |- curl (8.6.0)
+      |- openssl (3.2.0)
+        |- zlib (1.3.1)
+      |- zlib (1.3.1) (already shown)
+    |- json-c (0.17)
+    |- sqlite (3.45.1)
+    |- logger (1.2.0)
+  |- web-server (2.4.0)
+    |- libhttp (2.1.0)
+      |- openssl (3.2.0) (already shown)
+      |- json-c (0.17) (already shown)
+    |- sqlite (3.45.1) (already shown)
+    |- zlib (1.3.1) (already shown)
+  |- analytics (0.9.2)
+    |- json-c (0.17) (already shown)
+    |- sqlite (3.45.1) (already shown)
+
+=== Pincer (C Edition) ===
+1. Add package
+2. Add dependency (A needs B)
+3. Remove package
+4. Install package
+5. Uninstall package
+6. Show dependency tree
+7. Why (list dependents of X)
+8. Detect cycles
+9. List all packages
+10. Load / Save registry
+0. Exit
+Choice: Target package (X): Packages that depend on 'zlib':
+  openssl (3.2.0) [direct]
+  curl (8.6.0) [direct]
+  web-server (2.4.0) [direct]
+  libhttp (2.1.0) [transitive]
+  pincer-cli (1.0.0) [transitive]
+  app-bundle (3.0.0) [transitive]
+
+=== Pincer (C Edition) ===
+1. Add package
+2. Add dependency (A needs B)
+3. Remove package
+4. Install package
+5. Uninstall package
+6. Show dependency tree
+7. Why (list dependents of X)
+8. Detect cycles
+9. List all packages
+10. Load / Save registry
+0. Exit
+Choice: Package to install: Resolving install plan for pincer-cli:
+  Installing zlib (1.3.1) (needed by openssl)
+  Installing openssl (3.2.0) (needed by curl)
+  Installing curl (8.6.0) (needed by pincer-cli)
+  Installing json-c (0.17) (needed by pincer-cli)
+  Installing sqlite (3.45.1) (needed by pincer-cli)
+  Installing logger (1.2.0) (needed by pincer-cli)
+  Installing pincer-cli (1.0.0) (requested)
+
+=== Pincer (C Edition) ===
+1. Add package
+2. Add dependency (A needs B)
+3. Remove package
+4. Install package
+5. Uninstall package
+6. Show dependency tree
+7. Why (list dependents of X)
+8. Detect cycles
+9. List all packages
+10. Load / Save registry
+0. Exit
+Choice: Package to install: Resolving install plan for app-bundle:
+  Skipping zlib (1.3.1) - already installed
+  Skipping openssl (3.2.0) - already installed
+  Skipping curl (8.6.0) - already installed
+  Skipping json-c (0.17) - already installed
+  Skipping sqlite (3.45.1) - already installed
+  Skipping logger (1.2.0) - already installed
+  Skipping pincer-cli (1.0.0) - already installed
+  Installing libhttp (2.1.0) (needed by web-server)
+  Installing web-server (2.4.0) (needed by app-bundle)
+  Installing analytics (0.9.2) (needed by app-bundle)
+  Installing app-bundle (3.0.0) (requested)
+
+=== Pincer (C Edition) ===
+1. Add package
+2. Add dependency (A needs B)
+3. Remove package
+4. Install package
+5. Uninstall package
+6. Show dependency tree
+7. Why (list dependents of X)
+8. Detect cycles
+9. List all packages
+10. Load / Save registry
+0. Exit
+Choice: Package to uninstall: Cannot uninstall 'zlib': installed package 'openssl' depends on it.
+
+=== Pincer (C Edition) ===
+1. Add package
+2. Add dependency (A needs B)
+3. Remove package
+4. Install package
+5. Uninstall package
+6. Show dependency tree
+7. Why (list dependents of X)
+8. Detect cycles
+9. List all packages
+10. Load / Save registry
+0. Exit
+Choice: Package to remove: Cannot remove: package is currently installed.
+
+=== Pincer (C Edition) ===
+1. Add package
+2. Add dependency (A needs B)
+3. Remove package
+4. Install package
+5. Uninstall package
+6. Show dependency tree
+7. Why (list dependents of X)
+8. Detect cycles
+9. List all packages
+10. Load / Save registry
+0. Exit
+Choice: Package to uninstall: Uninstalled app-bundle (3.0.0).
+
+=== Pincer (C Edition) ===
+1. Add package
+2. Add dependency (A needs B)
+3. Remove package
+4. Install package
+5. Uninstall package
+6. Show dependency tree
+7. Why (list dependents of X)
+8. Detect cycles
+9. List all packages
+10. Load / Save registry
+0. Exit
+Choice: No cycles detected.
+
+=== Pincer (C Edition) ===
+1. Add package
+2. Add dependency (A needs B)
+3. Remove package
+4. Install package
+5. Uninstall package
+6. Show dependency tree
+7. Why (list dependents of X)
+8. Detect cycles
+9. List all packages
+10. Load / Save registry
+0. Exit
+Choice:   1. Load from file
+  2. Save to file
+Choice: File path: Saved 11 packages to 'data/saved_registry.txt'.
+
+=== Pincer (C Edition) ===
+1. Add package
+2. Add dependency (A needs B)
+3. Remove package
+4. Install package
+5. Uninstall package
+6. Show dependency tree
+7. Why (list dependents of X)
+8. Detect cycles
+9. List all packages
+10. Load / Save registry
+0. Exit
+Choice:   1. Load from file
+  2. Save to file
+Choice: File path: Line 6: missing dependency 'missing-pkg' for 'gamma'.
+Loaded 4 packages from 'data/cycle.txt' (1 missing dependencies).
+Cycle found: alpha -> beta -> gamma -> alpha
+
+=== Pincer (C Edition) ===
+1. Add package
+2. Add dependency (A needs B)
+3. Remove package
+4. Install package
+5. Uninstall package
+6. Show dependency tree
+7. Why (list dependents of X)
+8. Detect cycles
+9. List all packages
+10. Load / Save registry
+0. Exit
+Choice: Cycle found: alpha -> beta -> gamma -> alpha
+
+=== Pincer (C Edition) ===
+1. Add package
+2. Add dependency (A needs B)
+3. Remove package
+4. Install package
+5. Uninstall package
+6. Show dependency tree
+7. Why (list dependents of X)
+8. Detect cycles
+9. List all packages
+10. Load / Save registry
+0. Exit
+Choice: Goodbye!

@@ -1,0 +1,7 @@
+# Sample registry containing a dependency cycle (alpha -> beta -> gamma -> alpha)
+# Also includes a missing dependency for testing loader diagnostics.
+
+alpha 1.0.0 beta
+beta 1.0.0 gamma
+gamma 1.0.0 alpha missing-pkg
+delta 2.0.0
